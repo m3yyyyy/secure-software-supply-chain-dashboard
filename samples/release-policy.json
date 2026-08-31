@@ -1,0 +1,13 @@
+{
+  "policyVersion": "2026.08",
+  "requireSbom": true,
+  "requireProvenance": true,
+  "requireSignature": true,
+  "requireTransparencyLog": true,
+  "blockSeverity": ["critical", "high"],
+  "allowedLicenses": ["Apache-2.0", "BSD-3-Clause", "ISC", "MIT"],
+  "deniedLicenses": ["GPL-3.0-only", "AGPL-3.0-only"],
+  "maximumExceptionDays": 90,
+  "nonWaivable": ["provenance-digest-mismatch", "integrity-mismatch", "missing-required-evidence"],
+  "executionMode": "simulation-only"
+}

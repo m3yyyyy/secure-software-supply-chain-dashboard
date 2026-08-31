@@ -1,0 +1,37 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "northstar-checkout-api-3.4.0.tgz",
+      "digest": {
+        "sha256": "b6a8f7842a93c61f0da8917da91f2bc43b40a3f15c0fb3d2eb1f7d7c62aa419e"
+      }
+    }
+  ],
+  "predicateType": "https://slsa.dev/provenance/v1",
+  "predicate": {
+    "buildDefinition": {
+      "buildType": "https://github.com/actions/buildtypes/workflow/v1",
+      "externalParameters": {
+        "workflow": ".github/workflows/release.yml",
+        "source": "https://github.com/northstar-labs/checkout-api@7f43ad2190b759f9c4b87ba8a9124f64631cc0ad"
+      },
+      "internalParameters": {},
+      "resolvedDependencies": [
+        {
+          "uri": "git+https://github.com/northstar-labs/checkout-api.git",
+          "digest": { "gitCommit": "7f43ad2190b759f9c4b87ba8a9124f64631cc0ad" }
+        }
+      ]
+    },
+    "runDetails": {
+      "builder": { "id": "https://github.com/actions/runner/github-hosted" },
+      "metadata": {
+        "invocationId": "urn:uuid:13ea1747-5dde-465e-a81f-8d7d92772a21",
+        "startedOn": "2026-08-31T11:26:00Z",
+        "finishedOn": "2026-08-31T11:29:30Z"
+      },
+      "byproducts": []
+    }
+  }
+}

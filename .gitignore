@@ -1,0 +1,8 @@
+node_modules/
+.npm-cache/
+dist/
+.test-dist/
+coverage/
+.env
+*.local
+npm-debug.log*
