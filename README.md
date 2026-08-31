@@ -6,6 +6,8 @@
 ![Safety](https://img.shields.io/badge/execution-local%20simulation-C7F464)
 ![License](https://img.shields.io/badge/license-MIT-white)
 
+[**Open the live dashboard**](https://secure-software-supply-chain-dashboard.onrender.com) · [API health](https://secure-software-supply-chain-dashboard.onrender.com/api/health)
+
 **ChainGuard Control** is a local-first DevSecOps portfolio lab that turns software supply-chain evidence into an explainable release decision. It inventories a CycloneDX SBOM, correlates synthetic OSV advisories, verifies SLSA provenance and artifact attestations, applies license and integrity policy, and keeps the release gate closed whenever evidence is unsafe or unknown.
 
 The project demonstrates a modern 2026 engineering theme—software supply-chain security—without pretending to be a production scanner. Every package, advisory, identity, repository, and digest is fictional. Nothing is downloaded, installed, executed, released, or deployed by the application.
@@ -210,6 +212,8 @@ The runtime image uses a non-root user. Compose makes the container filesystem r
 5. Open the service URL; the dashboard is served from `/`.
 
 The free tier can sleep when inactive, so the first request may take longer. No environment secrets are required.
+
+Production: [secure-software-supply-chain-dashboard.onrender.com](https://secure-software-supply-chain-dashboard.onrender.com)
 
 ## Project structure
 
